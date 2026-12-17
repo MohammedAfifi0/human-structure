@@ -1,4 +1,4 @@
-# Branch Guide: Egyptian Arabic Short-Form Video (`reel-ar` & `skit-ar`)
+# Branch Guide: Arabic Short-Form Video (`reel-ar` & `skit-ar`)
 
 ## Rule 0: Viewer Value & Status Badge (Before Pass 0)
 
@@ -19,11 +19,11 @@ Plan phrases that fit one or two lines under the face. Frame for a 1080 x 1920 c
 
 Keep units, English names and numbers together and out of the platform controls.
 
-## Egyptian Arabic for the microphone
+## Spoken Arabic for the microphone
 
-Write in the speaker's own conversational Egyptian Arabic. Keep a regional expression where the speaker would say it naturally. Preserve English tool names in Latin letters and use standard decimal points on screen.
+Write in the speaker's own Arabic dialect. Keep a regional expression where the speaker would say it naturally. Preserve English tool names in Latin letters and use standard decimal points on screen.
 
-| Meaning | Watch out for | Wording to try in Egyptian Arabic |
+| Meaning | Watch out for | Examples to adapt to the speaker's dialect |
 |---|---|---|
 | False positives | Broad claims of perfect accuracy | `ولا مرة قال على كلام كتبه بني آدم إنه AI` when the data support that scope |
 | Flagged or caught | `علّم` is ambiguous | `لقط` / `كشف` / `اتكشف` |

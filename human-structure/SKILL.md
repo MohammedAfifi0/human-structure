@@ -1,6 +1,6 @@
 ---
 name: human-structure
-description: Draft or audit Egyptian Arabic Reel scripts, skits, and English or Arabic fiction and essays against AI structural and idea tells (StoryScope). Use when writing or restructuring a script or story.
+description: Draft or audit Arabic Reel scripts, skits, and English or Arabic fiction and essays against AI structural and idea tells (StoryScope). Use when writing or restructuring a script or story.
 ---
 
 # Human Structure: Ideation, Architecture, and LLM Audit
@@ -36,7 +36,7 @@ Before generating any outline or prose:
 ## Pass 1: Spine (Tail Sampling + Story Graph + Anti-Claude Contract)
 
 Load `references/model-fingerprints.md` and the single branch guide that matches the ask:
-- Egyptian Arabic Reels (`reel-ar`) or mascot skits (`skit-ar`): `references/reel-arabic.md`
+- Arabic Reels (`reel-ar`) or mascot skits (`skit-ar`): `references/reel-arabic.md`
 - Fiction or long-form essays (`fiction-en`, `essay-en`): `references/fiction-narrative.md`
 
 Execute in order:
@@ -54,7 +54,12 @@ Execute in order:
 Write `## Final Script` natively in the target voice directly from the Story Graph (never translate English prose into Arabic).
 
 - **Action before emotion:** Show emotional shifts through physical actions, dry concrete sensory anchors, or clipped concessions; never double-tell after a sharp line or add poetic emotion qualifiers (`"clean fury"`, `"felt small"`).
-- **Tight turns & TTS precision:** Keep spoken fiction turns under ~55 words (break complex explanations and long >5-turn math chains across interrupted exchanges grounded in logs or equipment). State exact setup costs without exaggeration (`Linux VM`, not `"an entire Linux machine"`). Keep Arabic read-aloud speech unambiguous (`خطّطها إنسان` not unvoweled `خطتها`, `لسه بتدفعها` not `ما انحلّت`), use natural Egyptian tech terms (`الـagent`, `وقت ما تحتاجه`, Latin `keyframes`/`captions`, never mixing `task` and `مهمة` back-to-back, never stacking two consecutive same-speaker skit lines), write Arabic dates in spoken form (`أول ديسمبر` / `1 ديسمبر`, never Latin `1 Dec` inside Arabic speech), state calculated totals once without repeating across adjacent turns, and drop em/en dashes, staged pivots (`"وهني اللي يغيّر الصورة"`, `"بس الصدمة"`), symmetrical banter, mic-drop chiasms, and 3-word staccato stacks. Use standard `.` decimals (`93.2%`) and clock colons (`00:10`).
+- **Tight turns & TTS precision:** Keep spoken fiction turns under ~55 words (break complex explanations and long >5-turn math chains across interrupted exchanges grounded in logs or equipment). State exact setup costs without exaggeration (`Linux VM`, not `"an entire Linux machine"`).
+  Keep Arabic read-aloud speech unambiguous (`خطّطها انسان` not unvoweled `خطتها`, `لسه بتدفعها` not `ما انحلّت`).
+  Use tech terms that sound natural in the speaker's dialect (`الagent`, `وقت ما تحتاجه`, Latin `keyframes`/`captions`, never mixing `task` and `مهمة` back-to-back, never stacking two consecutive same-speaker skit lines).
+  Write Arabic dates in spoken form (`اول ديسمبر` / `1 ديسمبر`, never Latin `1 Dec` inside Arabic speech).
+  State calculated totals once without repeating across adjacent turns, and drop em/en dashes, staged pivots
+  (`"وهني اللي يغيّر الصورة"`, `"بس الصدمة"`), symmetrical banter, mic-drop chiasms, and 3-word staccato stacks. Use standard `.` decimals (`93.2%`) and clock colons (`00:10`).
 - **Segment cadence shift:** Vary sentence lengths across Opening (clipped entry), Middle (candid analytical friction/proof), and Close (sharp cutoff).
 
 **Completion criterion:** Full draft sits cleanly under `## Final Script` with target length, natural spoken/prose cadence, zero info-dump speeches, and zero staged pivots.
@@ -65,7 +70,7 @@ Pure LLM verification: no Python scripts or code preprocessing.
 
 1. **Cold judge review:** Spawn a fresh-context LLM reviewer (a separate review subagent/delegate; if subagents are unavailable in the current session, execute an explicit fresh cold-read pass) using the exact brief and 8 gates in `references/audit-rubric.md`.
 2. **Strict blind input:** Pass the judge **ONLY `## Final Script`**, the target format/duration, and verified source facts for accuracy checking. NEVER pass `## Anchor`, `## Tail Sampling`, or `## Story Graph`, so structural gaps cannot hide behind good intentions.
-3. **Judge protocol:** The judge extracts a cold 5-7 bullet English discourse-role outline first, verifies all math and dataset/model bindings, reads the full text aloud for natural Egyptian Arabic or English flow and viewer value, and returns `VERDICT: PASS` or `VERDICT: REVISE` with `<= 5` specific line-level fixes.
+3. **Judge protocol:** The judge extracts a cold 5-7 bullet English discourse-role outline first, verifies all math and dataset/model bindings, reads the full text aloud for natural Arabic or English flow and viewer value, and returns `VERDICT: PASS` or `VERDICT: REVISE` with `<= 5` specific line-level fixes.
 4. **Revise & re-judge:** Apply surgical edits for any `REVISE` findings and run one follow-up cold check (cap at 2 judge rounds). Record the cold outline, gate table, edits applied, and final judge verdict under `## LLM Judge Review`.
 
 **Completion criterion:** `## LLM Judge Review` records the cold judge's English outline, surgical fixes applied, and a final `VERDICT: PASS` across all applicable gates.

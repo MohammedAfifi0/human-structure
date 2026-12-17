@@ -1,10 +1,10 @@
 # human-structure
 
-A Claude skill for writing and checking Egyptian Arabic Reel scripts, two-character skits, and English or Arabic fiction and essays.
+A Claude skill for writing and checking Arabic Reel scripts, two-character skits, and English or Arabic fiction and essays.
 
 دي الskill اللي بنيتها على بحث StoryScope وابحاث تانية
 
-تنفع لو بتكتب سكريبت ريل بالمصري، او قصة او مقال بالعربي او الانجليزي
+تنفع لو بتكتب سكريبت ريل بالعربي، او قصة او مقال بالعربي او الانجليزي
 
 انا بشغلها قبل اي كتابة، والخطوات تحت بالانجليزي
 
@@ -19,7 +19,7 @@ Claude goes through four passes:
 3. The draft, written straight in the target voice and never translated from English.
 4. A fresh reviewer that sees only the final script, scores the gates that apply (8 in all), and returns PASS or REVISE with up to 5 line fixes.
 
-For Reels it also covers Egyptian wording for the microphone, a budget of 3 to 5 numbers, a catch in the middle, and a short keyword CTA.
+For Reels it also covers spoken Arabic in the speaker's dialect, a budget of 3 to 5 numbers, a catch in the middle, and a short keyword CTA.
 
 It's a writing tool. Don't use it to strip or hide watermarks.
 

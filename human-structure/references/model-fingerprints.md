@@ -11,7 +11,7 @@ Measured in StoryScope (`arXiv:2604.03136`, v6, §5 and Table 17) across 61,608 
 | **Epilogue / moralizing wrap-up (epilogue or flash-forward ending: uniqueness 8.9; theme spelled out: `77%` of stories across all five AI models vs `52%` human)** | Adds `"يعني المهم الخطة"`, `"مشروع حلو تتابعه"`, or reflective closing pages. | Stop cleanly on the final proof, unresolved operational cost, or exact CTA. |
 | **Staged pivots & dialogue symmetry (blind-test tell)** | Writes `"وهني اللي يغيّر الصورة"`, `"بس الصدمة"`, mirrored retorts (`"إنت دايم... / وأنت دايم..."`), aphoristic chiasms (`"Dashboard counts X, I count Y"`), or 3-word staccato stacks. | Cut pivot labels and symmetrical quips; let the contradiction land directly in plain speech. |
 | **Over-compensated emotion & neat buttons (blind-test tell)** | When told "plain emotion", writes `"That landed. He felt small."`, `"clean fury, the kind with arithmetic"`, or `"Nobody spoke."` + `"No. I had ships."` | Let action/concession carry emotion; keep any plain-feeling phrase unadorned. |
-| **Uniform segment rhythm & translation-ese (blind-test tell)** | Hook/Middle/Close have identical sentence lengths; uses stiff Arabic (`إنذارات كاذبة`, `علّم`, `macro-F1`). | Compress hooks, use conversational Egyptian Arabic in the middle catch, vary segment cadence. |
+| **Uniform segment rhythm & translation-ese (blind-test tell)** | Hook/Middle/Close have identical sentence lengths; uses stiff Arabic (see the examples in `reel-arabic.md`). | Compress hooks, use the speaker's own dialect in the middle catch, vary segment cadence. |
 
 ## Other Model Families (Multi-Model Reference)
 
