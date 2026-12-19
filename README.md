@@ -8,6 +8,14 @@ A Claude skill for writing and checking Arabic Reel scripts, two-character skits
 
 انا بشغلها قبل اي كتابة، والخطوات تحت بالانجليزي
 
+ابعت لينك الصفحة دي لClaude وقوله يمشي عليها وهو بيكتبلك. ودي ملفات الskill نفسها:
+
+- [SKILL.md](https://github.com/MohammedAfifi0/human-structure/blob/main/human-structure/SKILL.md)، الملف الاساسي
+- [model-fingerprints.md](https://github.com/MohammedAfifi0/human-structure/blob/main/human-structure/references/model-fingerprints.md)
+- [reel-arabic.md](https://github.com/MohammedAfifi0/human-structure/blob/main/human-structure/references/reel-arabic.md)، للريلز
+- [fiction-narrative.md](https://github.com/MohammedAfifi0/human-structure/blob/main/human-structure/references/fiction-narrative.md)، للقصص والمقالات
+- [audit-rubric.md](https://github.com/MohammedAfifi0/human-structure/blob/main/human-structure/references/audit-rubric.md)، للمراجعة في الاخر
+
 ## What it does
 
 It works on the structure of a piece: what it opens on, the order of the beats, where the catch goes, and how it ends. Swapping words leaves that structure as the model chose it.
